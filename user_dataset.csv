@@ -1,0 +1,8 @@
+UserID,UserName,City,Email,PurchaseAmount
+101,Alice,New York,alice@example.com,250.0
+102,Bob,Los Angeles,bob@example.com,300.0
+103,Charlie,,charlie@example.com,150.0
+104,David,Chicago, ,400.0
+105,,Houston,eve@example.com,
+101,Alice,New York,alice@example.com,250.0
+102,Bob,Los Angeles,bob@example.com,300.0
